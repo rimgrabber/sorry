@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>I'm Sorry | Forgive Me</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+        <source src="sorry-song2.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+        <div id="initial-view">
+            <h1>Hey The Most Beautiful! ❤️</h1>
+            <h2>My Khushi/Raina/Gudia/Rhino!!</h2>
+            <p>I'm truly sorry...</p>
+
+            <div class="icon-container" onclick="showApology()">
+                ❤️
+            </div>
+
+            <p class="click-text">Click the heart to see my apology</p>
+        </div>
+
+        <div id="apology-view" class="hidden">
+            <div class="gif-container">
+                <div class="tenor-gif-embed" data-postid="9685458" data-share-method="host" data-aspect-ratio="1.51064"
+                    data-width="100%"><a href="https://tenor.com/view/jim-pam-office-hug-fight-gif-9685458">Jim Pam GIF</a>from <a
+                        href="https://tenor.com/search/jim-gifs">Jim GIFs</a></div>
+                <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+            </div>
+
+            <h2>I'm Really Sorry...</h2>
+
+            <div class="message-box">
+                <p id="typed-text"></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
